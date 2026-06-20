@@ -1,0 +1,44 @@
+State,Best_Model
+Alabama,lstm
+Arizona,prophet
+Arkansas,arima
+California,arima
+Colorado,lstm
+Connecticut,prophet
+Florida,prophet
+Georgia,arima
+Illinois,arima
+Indiana,arima
+Iowa,prophet
+Kansas,prophet
+Kentucky,arima
+Louisiana,prophet
+Maine,lstm
+Maryland,arima
+Massachusetts,arima
+Michigan,xgboost
+Minnesota,lstm
+Mississippi,xgboost
+Missouri,prophet
+Nebraska,arima
+Nevada,arima
+New Hampshire,lstm
+New Mexico,prophet
+New York,arima
+North Carolina,xgboost
+Ohio,arima
+Oklahoma,prophet
+Oregon,lstm
+Pennsylvania,xgboost
+Rhode Island,lstm
+South Carolina,arima
+South Dakota,lstm
+Tennessee,arima
+Texas,prophet
+Utah,arima
+Vermont,lstm
+Virginia,xgboost
+Washington,lstm
+West Virginia,prophet
+Wisconsin,lstm
+Wyoming,lstm
